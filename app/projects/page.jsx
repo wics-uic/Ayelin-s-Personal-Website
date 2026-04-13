@@ -30,37 +30,41 @@ const projects = [
 
 function ProjectCard({ title, role, description, tools, github }) {
   return (
-    <div className="rounded-[34px] bg-[#f3ede6] p-8 shadow-[0_14px_40px_rgba(114,93,67,0.08)]">
-      <h2 className="text-[40px] font-semibold leading-tight tracking-[-0.03em] text-[#4a3f37]">
-        {title}
-      </h2>
+    <div className="group relative">
+      <div className="absolute inset-0 rounded-[34px] bg-[#d9c7b3]/40 opacity-0 blur-2xl transition-all duration-300 group-hover:opacity-100 group-hover:scale-[1.04]" />
 
-      <p className="mt-3 text-[18px] font-semibold text-[#5a4d45]">{role}</p>
+      <div className="relative rounded-[34px] border border-transparent bg-[#f3ede6] p-8 shadow-[0_14px_40px_rgba(114,93,67,0.08)] transition-all duration-300 ease-out transform-gpu group-hover:-translate-y-4 group-hover:scale-[1.03] group-hover:border-[#d8c4ae] group-hover:shadow-[0_30px_70px_rgba(114,93,67,0.20)]">
+        <h2 className="text-[40px] font-semibold leading-tight tracking-[-0.03em] text-[#4a3f37]">
+          {title}
+        </h2>
 
-      <p className="mt-5 text-[18px] leading-[1.8] text-[#685c54]">
-        {description}
-      </p>
+        <p className="mt-3 text-[18px] font-semibold text-[#5a4d45]">{role}</p>
 
-      <div className="mt-6 flex flex-wrap gap-3">
-        {tools.map((tool) => (
-          <span
-            key={tool}
-            className="rounded-full bg-[#e8ddd1] px-4 py-2 text-[15px] text-[#5b5048]"
+        <p className="mt-5 text-[18px] leading-[1.8] text-[#685c54]">
+          {description}
+        </p>
+
+        <div className="mt-6 flex flex-wrap gap-3">
+          {tools.map((tool) => (
+            <span
+              key={tool}
+              className="rounded-full bg-[#e8ddd1] px-4 py-2 text-[15px] text-[#5b5048]"
+            >
+              {tool}
+            </span>
+          ))}
+        </div>
+
+        <div className="mt-6">
+          <a
+            href={github}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block rounded-full bg-[#c8b29a] px-6 py-3 text-[17px] font-medium text-white transition hover:opacity-90"
           >
-            {tool}
-          </span>
-        ))}
-      </div>
-
-      <div className="mt-6">
-        <a
-          href={github}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-block rounded-full bg-[#c8b29a] px-6 py-3 text-[17px] font-medium text-white transition hover:opacity-90"
-        >
-          View GitHub
-        </a>
+            View GitHub
+          </a>
+        </div>
       </div>
     </div>
   );

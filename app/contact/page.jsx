@@ -95,7 +95,7 @@ function EnvelopeLineGraphic() {
 
 export default function Contact() {
   return (
-    <div className="min-h-screen bg-[#ece3d8] px-6 pb-8 pt-4">
+    <div className="min-h-screen bg-[#ece3d8] px-6 pb-12 pt-4">
       <div className="relative mx-auto max-w-[1550px] overflow-hidden rounded-[40px]">
         <div className="pointer-events-none absolute left-[-40px] top-[110px] h-[260px] w-[260px] rounded-full bg-[#e6d9cb] opacity-80" />
         <div className="pointer-events-none absolute bottom-[80px] right-[-80px] h-[220px] w-[220px] rounded-full bg-[#e8dccf] opacity-70" />
@@ -118,8 +118,8 @@ export default function Contact() {
           </div>
         </nav>
 
-        <section className="relative z-10 mx-auto max-w-[900px] px-8 py-10 md:px-14 lg:px-16 lg:py-12">
-          <div className="pt-2">
+        <section className="relative z-10 px-8 py-10 md:px-14 lg:px-16 lg:py-12">
+          <div className="max-w-[980px]">
             <h1 className="text-5xl font-bold tracking-[-0.03em] text-[#2f2a27]">
               Let&apos;s Connect
             </h1>
